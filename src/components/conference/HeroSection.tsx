@@ -1,0 +1,65 @@
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import { Calendar, MapPin, FileText, Send, CalendarClock } from "lucide-react";
+
+export function HeroSection() {
+  return (
+    <section className="hero-section relative">
+      <div className="relative mx-auto max-w-7xl px-4 py-16 md:px-6 md:py-24 lg:py-32">
+        {/* Conference badge */}
+        <div className="mb-6 animate-fade-in">
+          <span className="inline-flex items-center gap-2 rounded-full border border-infrastructure-foreground/20 bg-infrastructure-foreground/10 px-4 py-1.5 text-sm font-medium text-infrastructure-foreground">
+            <Calendar className="h-4 w-4" />
+            International Conference 2026
+          </span>
+        </div>
+
+        {/* Main title */}
+        <h1 className="mb-4 max-w-4xl text-infrastructure-foreground animate-fade-in" style={{ animationDelay: "0.1s" }}>
+          Design of Cyber-Secure
+          <br />
+          Critical Infrastructure
+        </h1>
+
+        {/* Subtitle */}
+        <p className="mb-8 max-w-2xl text-lg text-infrastructure-foreground/80 md:text-xl animate-fade-in" style={{ animationDelay: "0.2s" }}>
+          An International Conference on Secure-by-Design Approaches for Critical Infrastructure
+        </p>
+
+        {/* Event details */}
+        <div className="mb-10 flex flex-wrap gap-6 text-infrastructure-foreground/90 animate-fade-in" style={{ animationDelay: "0.3s" }}>
+          <div className="flex items-center gap-2">
+            <Calendar className="h-5 w-5 text-infrastructure-foreground/70" />
+            <span className="font-medium">2–3 September 2026 (TBC)</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <MapPin className="h-5 w-5 text-infrastructure-foreground/70" />
+            <span className="font-medium">The Water Tower, Buford, Georgia, USA</span>
+          </div>
+        </div>
+
+        {/* CTA buttons */}
+        <div className="flex flex-wrap gap-4 animate-fade-in" style={{ animationDelay: "0.4s" }}>
+          <Button variant="hero" size="xl" asChild>
+            <Link to="/call-for-papers">
+              <FileText className="h-5 w-5" />
+              Call for Papers
+            </Link>
+          </Button>
+          <Button variant="heroOutline" size="xl" asChild>
+            <a href="https://easychair.org" target="_blank" rel="noopener noreferrer">
+              <Send className="h-5 w-5" />
+              Submit via EasyChair
+            </a>
+          </Button>
+          <Button variant="heroOutline" size="xl" asChild>
+            <Link to="/dates">
+              <CalendarClock className="h-5 w-5" />
+              Important Dates
+            </Link>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}

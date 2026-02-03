@@ -1,0 +1,125 @@
+import { ConferenceLayout } from "@/components/layout/ConferenceLayout";
+import { Users, Award, BookOpen, MessageSquare } from "lucide-react";
+
+const CommitteePage = () => {
+  return (
+    <ConferenceLayout>
+      {/* Page header */}
+      <div className="border-b bg-card">
+        <div className="section-container">
+          <h1 className="text-foreground">Organising Committee</h1>
+          <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
+            The conference is organised by an international team of researchers and practitioners 
+            with expertise in critical infrastructure security.
+          </p>
+        </div>
+      </div>
+
+      {/* Main content */}
+      <div className="section-container">
+        {/* General Chairs */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <Award className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">General Chairs</h2>
+          </div>
+          
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[1, 2].map((i) => (
+              <div key={i} className="conference-card">
+                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-muted">
+                  <Users className="h-8 w-8 text-muted-foreground" />
+                </div>
+                <h3 className="mb-1 font-semibold text-foreground">To Be Announced</h3>
+                <p className="text-sm text-muted-foreground">Affiliation</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Program Chairs */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <BookOpen className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">Program Chairs</h2>
+          </div>
+          
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[1, 2, 3].map((i) => (
+              <div key={i} className="conference-card">
+                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-muted">
+                  <Users className="h-8 w-8 text-muted-foreground" />
+                </div>
+                <h3 className="mb-1 font-semibold text-foreground">To Be Announced</h3>
+                <p className="text-sm text-muted-foreground">Affiliation</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Technical Program Committee */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <Users className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">Technical Program Committee</h2>
+          </div>
+          
+          <div className="conference-card">
+            <p className="text-muted-foreground">
+              The Technical Program Committee comprises international experts in critical infrastructure 
+              security, cyber-physical systems, and operational technology. The full list of TPC members 
+              will be announced in early 2026.
+            </p>
+            
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+              {Array.from({ length: 8 }).map((_, i) => (
+                <div key={i} className="rounded-md border bg-muted/30 p-3">
+                  <p className="text-sm font-medium text-muted-foreground">TBA</p>
+                  <p className="text-xs text-muted-foreground/70">Affiliation</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Advisory Board */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <MessageSquare className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">Advisory Board</h2>
+          </div>
+          
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[1, 2, 3, 4].map((i) => (
+              <div key={i} className="conference-card">
+                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-muted">
+                  <Users className="h-8 w-8 text-muted-foreground" />
+                </div>
+                <h3 className="mb-1 font-semibold text-foreground">To Be Announced</h3>
+                <p className="text-sm text-muted-foreground">Affiliation</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Note */}
+        <div className="rounded-lg border bg-muted/50 p-6">
+          <p className="text-center text-muted-foreground">
+            Committee details will be updated as confirmations are received. 
+            Check back for announcements or subscribe to our mailing list for updates.
+          </p>
+        </div>
+      </div>
+    </ConferenceLayout>
+  );
+};
+
+export default CommitteePage;
