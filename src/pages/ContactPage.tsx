@@ -28,17 +28,17 @@ const ContactPage = () => {
                 <p className="text-muted-foreground">For all conference-related questions</p>
               </div>
             </div>
-            
+
             <div className="rounded-md bg-muted/50 p-4">
               <p className="text-sm text-muted-foreground mb-2">Email:</p>
-              <a 
-                href="mailto:dcs-ci26@conference.org" 
+              <a
+                href="mailto:itrust@sutd.edu.sg"
                 className="text-lg font-medium text-accent hover:underline"
               >
-                dcs-ci26@conference.org
+                itrust@sutd.edu.sg
               </a>
               <p className="mt-4 text-sm text-muted-foreground">
-                (Placeholder email - to be updated with actual contact address)
+
               </p>
             </div>
 
@@ -64,9 +64,9 @@ const ContactPage = () => {
               <div>
                 <h3 className="mb-2 font-semibold text-foreground">Hosting Disclaimer</h3>
                 <p className="text-muted-foreground">
-                  This website is hosted independently and is <strong>not hosted on SUTD infrastructure</strong>. 
-                  While the DCS-CI conference series has historical connections to the iTrust research centre 
-                  at the Singapore University of Technology and Design, this particular website and its 
+                  This website is hosted independently and is <strong>not hosted on SUTD infrastructure</strong>.
+                  While the DCS-CI conference series has historical connections to the iTrust research centre
+                  at the Singapore University of Technology and Design, this particular website and its
                   hosting are managed independently.
                 </p>
               </div>
@@ -82,12 +82,12 @@ const ContactPage = () => {
               <div>
                 <h3 className="mb-2 font-semibold text-foreground">Copyright Notice</h3>
                 <p className="text-sm text-muted-foreground mb-4">
-                  © 2026 Design of Cyber-Secure Critical Infrastructure (DCS-CI) 26 Conference. 
+                  © 2026 Design of Cyber-Secure Critical Infrastructure (DCS-CI) 26 Conference.
                   All rights reserved.
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  The content of this website is provided for informational purposes. Conference organizers 
-                  reserve the right to update information as planning progresses. For the most current 
+                  The content of this website is provided for informational purposes. Conference organizers
+                  reserve the right to update information as planning progresses. For the most current
                   information, please check back regularly or contact the organizing committee.
                 </p>
               </div>
