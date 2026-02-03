@@ -41,9 +41,8 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
     <div className="min-h-screen bg-background">
       {/* Mobile header */}
       <header className="sticky top-0 z-50 flex h-16 items-center justify-between border-b bg-card px-4 lg:hidden">
-        <Link to="/" className="flex items-center gap-2">
-          <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-8 w-8 object-contain" />
-          <span className="font-semibold text-foreground">DCS-CI 26</span>
+        <Link to="/" className="flex items-center justify-center">
+          <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-12 w-auto object-contain" />
         </Link>
         <Button
           variant="ghost"
@@ -128,13 +127,7 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
           <div className="mx-auto max-w-7xl px-4 py-8 md:px-6 lg:px-8">
             <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
               <div className="flex items-center gap-3">
-                <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-8 w-8 object-contain" />
-                <div>
-                  <p className="text-sm font-semibold text-foreground">DCS-CI 26</p>
-                  <p className="text-xs text-muted-foreground">
-                    Design of Cyber-Secure Critical Infrastructure
-                  </p>
-                </div>
+                <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-14 w-auto object-contain" />
               </div>
               <div className="text-center md:text-right">
                 <p className="text-xs text-muted-foreground">
