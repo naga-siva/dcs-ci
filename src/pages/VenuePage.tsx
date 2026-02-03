@@ -23,13 +23,13 @@ const VenuePage = () => {
             <MapPin className="h-6 w-6 text-accent" />
             Conference Venue
           </h2>
-          
+
           <div className="conference-card mb-6">
             <h3 className="mb-2 text-2xl font-semibold text-foreground">The Water Tower</h3>
-            <p className="mb-4 text-lg text-accent">Buford, Georgia, USA</p>
+            <p className="mb-4 text-lg text-accent">2500 Clean Water Ct, Buford, GA 30519, United States</p>
             <p className="text-muted-foreground">
-              DCS-CI 26 will be held at The Water Tower in Buford, Georgia. This unique venue provides 
-              an inspiring setting for discussions on critical infrastructure protection, symbolically 
+              DCS-CI 26 will be held at The Water Tower in Buford, Georgia. This unique venue provides
+              an inspiring setting for discussions on critical infrastructure protection, symbolically
               connecting to the conference's origins in water infrastructure security.
             </p>
           </div>
@@ -38,7 +38,7 @@ const VenuePage = () => {
           <div className="overflow-hidden rounded-lg border bg-muted/50">
             <div className="aspect-video w-full">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52925.95385377766!2d-84.0457!3d34.1207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f5963e6e4a5f21%3A0xe1e5de0d78dc76e8!2sBuford%2C%20GA%2C%20USA!5e0!3m2!1sen!2ssg!4v1700000000000!5m2!1sen!2ssg"
+                src="https://maps.google.com/maps?q=2500+Clean+Water+Ct,+Buford,+GA+30519&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -57,14 +57,14 @@ const VenuePage = () => {
             <Plane className="h-6 w-6 text-accent" />
             Travel Information
           </h2>
-          
+
           <div className="conference-card">
             <h3 className="mb-4 text-lg font-semibold">Getting to Buford</h3>
             <p className="mb-4 text-muted-foreground">
-              The nearest major airport is <strong>Hartsfield-Jackson Atlanta International Airport (ATL)</strong>, 
+              The nearest major airport is <strong>Hartsfield-Jackson Atlanta International Airport (ATL)</strong>,
               one of the world's busiest airports with extensive domestic and international connections.
             </p>
-            
+
             <div className="space-y-4">
               <div className="rounded-md bg-muted/50 p-4">
                 <h4 className="mb-2 font-semibold">From Atlanta Airport</h4>
@@ -80,7 +80,7 @@ const VenuePage = () => {
               <div className="flex items-start gap-3">
                 <Info className="mt-0.5 h-5 w-5 flex-shrink-0 text-muted-foreground" />
                 <p className="text-sm text-muted-foreground">
-                  Detailed travel instructions, including recommended transportation options and directions, 
+                  Detailed travel instructions, including recommended transportation options and directions,
                   will be provided closer to the conference dates.
                 </p>
               </div>
@@ -94,18 +94,18 @@ const VenuePage = () => {
             <Building className="h-6 w-6 text-accent" />
             Accommodation
           </h2>
-          
+
           <div className="conference-card">
             <p className="mb-4 text-muted-foreground">
-              A list of recommended hotels in the Buford area will be published closer to the conference. 
+              A list of recommended hotels in the Buford area will be published closer to the conference.
               We are working to secure conference rates at select properties for attendees.
             </p>
-            
+
             <div className="rounded-md bg-muted/50 p-4">
               <h4 className="mb-2 font-semibold">Accommodation Options</h4>
               <p className="text-sm text-muted-foreground">
-                The Buford area, located near Lake Lanier and the Mall of Georgia, offers a variety of 
-                accommodation options ranging from budget-friendly hotels to full-service properties. 
+                The Buford area, located near Lake Lanier and the Mall of Georgia, offers a variety of
+                accommodation options ranging from budget-friendly hotels to full-service properties.
                 Attendees may also consider staying in nearby Duluth or Suwanee.
               </p>
             </div>
@@ -127,13 +127,13 @@ const VenuePage = () => {
             <CreditCard className="h-6 w-6 text-accent" />
             Visa Information
           </h2>
-          
+
           <div className="conference-card">
             <p className="mb-4 text-muted-foreground">
-              International attendees may require a visa to enter the United States. We recommend checking 
+              International attendees may require a visa to enter the United States. We recommend checking
               visa requirements well in advance and applying early.
             </p>
-            
+
             <div className="space-y-4">
               <div className="rounded-md bg-muted/50 p-4">
                 <h4 className="mb-2 font-semibold">Visa Requirements</h4>
@@ -158,7 +158,7 @@ const VenuePage = () => {
               <div className="flex items-start gap-3">
                 <Info className="mt-0.5 h-5 w-5 flex-shrink-0 text-muted-foreground" />
                 <p className="text-sm text-muted-foreground">
-                  <strong>Invitation Letters:</strong> Upon request, the conference can provide official 
+                  <strong>Invitation Letters:</strong> Upon request, the conference can provide official
                   invitation letters to support visa applications for registered attendees with accepted papers.
                 </p>
               </div>
@@ -170,7 +170,7 @@ const VenuePage = () => {
         <div className="mt-12 rounded-lg border-l-4 border-l-accent bg-accent/5 p-6">
           <h3 className="mb-2">Questions About Travel or Venue?</h3>
           <p className="mb-4 text-muted-foreground">
-            If you have questions about the venue, travel arrangements, or visa requirements, 
+            If you have questions about the venue, travel arrangements, or visa requirements,
             please contact the organizing committee.
           </p>
           <Button variant="cta" asChild>
