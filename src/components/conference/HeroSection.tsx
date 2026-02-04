@@ -47,7 +47,7 @@ export function HeroSection() {
             </Link>
           </Button>
           <Button variant="heroOutline" size="xl" asChild>
-            <a href="https://easychair.org" target="_blank" rel="noopener noreferrer">
+            <a href="https://easychair.org/conferences/?conf=dcsci2026" target="_blank" rel="noopener noreferrer">
               <Send className="h-5 w-5" />
               Submit via EasyChair
             </a>
