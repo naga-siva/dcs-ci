@@ -1,7 +1,7 @@
 import { ConferenceLayout } from "@/components/layout/ConferenceLayout";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Shield, AlertTriangle, Cog, RefreshCcw, Cpu, FlaskConical, Info } from "lucide-react";
+import { ArrowRight, Shield, AlertTriangle, Cog, RefreshCcw, Cpu, FlaskConical, Info, Brain } from "lucide-react";
 
 const topics = [
   {
@@ -81,6 +81,19 @@ const topics = [
       "Metrics and indicators for infrastructure security posture",
     ],
   },
+  {
+    icon: Brain,
+    title: "AI for Cyber-Physical System Security",
+    description: "Innovative use of AI for novel and effective approaches to attack and defence in cyber-physical systems.",
+    subtopics: [
+      "Machine learning for intrusion detection in industrial control systems",
+      "AI-driven threat hunting and anomaly detection in OT networks",
+      "Adversarial machine learning and AI system robustness",
+      "Automated vulnerability discovery and exploit generation",
+      "AI-assisted incident response and forensic analysis",
+      "Generative AI for attack simulation and red teaming",
+    ],
+  },
 ];
 
 const TopicsPage = () => {
@@ -114,7 +127,7 @@ const TopicsPage = () => {
                   <p className="mt-2 text-muted-foreground">{topic.description}</p>
                 </div>
               </div>
-              
+
               <div className="ml-16">
                 <h4 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
                   Example Areas
@@ -141,10 +154,10 @@ const TopicsPage = () => {
             <div>
               <h3 className="mb-2 font-semibold text-foreground">Submissions Outside Listed Topics</h3>
               <p className="text-muted-foreground">
-                The topics listed above are indicative rather than exhaustive. Submissions that address 
-                cyber-secure critical infrastructure from perspectives not explicitly listed may still be 
-                considered if they are relevant to the conference themes and meet academic quality standards. 
-                Authors are encouraged to contact the program chairs if uncertain about the suitability of 
+                The topics listed above are indicative rather than exhaustive. Submissions that address
+                cyber-secure critical infrastructure from perspectives not explicitly listed may still be
+                considered if they are relevant to the conference themes and meet academic quality standards.
+                Authors are encouraged to contact the program chairs if uncertain about the suitability of
                 their topic.
               </p>
             </div>

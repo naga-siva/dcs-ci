@@ -9,7 +9,7 @@ const CommitteePage = () => {
         <div className="section-container">
           <h1 className="text-foreground">Organising Committee</h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            The conference is organised by an international team of researchers and practitioners 
+            The conference is organised by an international team of researchers and practitioners
             with expertise in critical infrastructure security.
           </p>
         </div>
@@ -25,15 +25,28 @@ const CommitteePage = () => {
             </div>
             <h2 className="text-2xl font-semibold text-foreground">General Chairs</h2>
           </div>
-          
+
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[1, 2].map((i) => (
-              <div key={i} className="conference-card">
-                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-muted">
-                  <Users className="h-8 w-8 text-muted-foreground" />
-                </div>
-                <h3 className="mb-1 font-semibold text-foreground">To Be Announced</h3>
-                <p className="text-sm text-muted-foreground">Affiliation</p>
+            {[
+              {
+                name: "Jianying Zhou",
+                affiliation: "SUTD, Singapore",
+                image: "/Jianying Zhou (SUTD, Singapore).jpg"
+              },
+              {
+                name: "Melissa Meeker",
+                affiliation: "TWT, USA",
+                image: "/Melissa Meeker (TWT, USA).jpeg"
+              },
+            ].map((chair) => (
+              <div key={chair.name} className="conference-card flex flex-col items-center text-center">
+                <img
+                  src={chair.image}
+                  alt={chair.name}
+                  className="mb-4 h-24 w-24 rounded-full object-cover border-2 border-muted"
+                />
+                <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
+                <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
               </div>
             ))}
           </div>
@@ -47,15 +60,84 @@ const CommitteePage = () => {
             </div>
             <h2 className="text-2xl font-semibold text-foreground">Program Chairs</h2>
           </div>
-          
+
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[1, 2, 3].map((i) => (
-              <div key={i} className="conference-card">
-                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-muted">
-                  <Users className="h-8 w-8 text-muted-foreground" />
-                </div>
-                <h3 className="mb-1 font-semibold text-foreground">To Be Announced</h3>
-                <p className="text-sm text-muted-foreground">Affiliation</p>
+            {[
+              {
+                name: "Saman Zonouz",
+                affiliation: "GaTech, USA",
+                image: "/Saman Zonouz (GaTech, USA).webp"
+              },
+              {
+                name: "Daisuke Mashima",
+                affiliation: "SUTD, Singapore",
+                image: "/Daisuke Mashima (SUTD, Singapore) .jpg"
+              },
+            ].map((chair) => (
+              <div key={chair.name} className="conference-card flex flex-col items-center text-center">
+                <img
+                  src={chair.image}
+                  alt={chair.name}
+                  className="mb-4 h-24 w-24 rounded-full object-cover border-2 border-muted"
+                />
+                <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
+                <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Organizing Chairs */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <Users className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">Organizing Chairs</h2>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                role: "Training & Demo Chair",
+                name: "Aditya Mathur",
+                affiliation: "SUTD, Singapore",
+                image: "/Aditya Mathur (SUTD, Singapore).jpg"
+              },
+              {
+                role: "Organizing Chair",
+                name: "Mark Goh",
+                affiliation: "SUTD, Singapore",
+                image: "/Mark Goh (SUTD, Singapore).png"
+              },
+              {
+                role: "Publication Chair",
+                name: "Awais Yousaf",
+                affiliation: "SUTD, Singapore",
+                image: "/Awais Yousaf (SUTD, Singapore).jpg"
+              },
+              {
+                role: "Publicity Chair",
+                name: "Vanessa Lee",
+                affiliation: "SUTD, Singapore",
+                image: "/Vanessa Lee (SUTD, Singapore).jpg"
+              },
+              {
+                role: "Web Chair",
+                name: "Nagarajan Sivanadipatham",
+                affiliation: "SUTD, Singapore",
+                image: "/Nagarajan Sivanadipatham (SUTD, Singapore).jpg"
+              },
+            ].map((chair) => (
+              <div key={chair.name} className="conference-card flex flex-col items-center text-center">
+                <img
+                  src={chair.image}
+                  alt={chair.name}
+                  className="mb-4 h-24 w-24 rounded-full object-cover border-2 border-muted"
+                />
+                <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
+                <p className="text-sm font-medium text-primary">{chair.role}</p>
+                <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
               </div>
             ))}
           </div>
@@ -69,14 +151,14 @@ const CommitteePage = () => {
             </div>
             <h2 className="text-2xl font-semibold text-foreground">Technical Program Committee</h2>
           </div>
-          
+
           <div className="conference-card">
             <p className="text-muted-foreground">
-              The Technical Program Committee comprises international experts in critical infrastructure 
-              security, cyber-physical systems, and operational technology. The full list of TPC members 
+              The Technical Program Committee comprises international experts in critical infrastructure
+              security, cyber-physical systems, and operational technology. The full list of TPC members
               will be announced in early 2026.
             </p>
-            
+
             <div className="mt-6 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
               {Array.from({ length: 8 }).map((_, i) => (
                 <div key={i} className="rounded-md border bg-muted/30 p-3">
@@ -96,7 +178,7 @@ const CommitteePage = () => {
             </div>
             <h2 className="text-2xl font-semibold text-foreground">Advisory Board</h2>
           </div>
-          
+
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[1, 2, 3, 4].map((i) => (
               <div key={i} className="conference-card">
@@ -113,7 +195,7 @@ const CommitteePage = () => {
         {/* Note */}
         <div className="rounded-lg border bg-muted/50 p-6">
           <p className="text-center text-muted-foreground">
-            Committee details will be updated as confirmations are received. 
+            Committee details will be updated as confirmations are received.
             Check back for announcements or subscribe to our mailing list for updates.
           </p>
         </div>
