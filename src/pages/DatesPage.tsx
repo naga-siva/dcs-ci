@@ -68,7 +68,7 @@ const DatesPage = () => {
         <div className="relative">
           {/* Timeline line */}
           <div className="absolute left-6 top-0 hidden h-full w-0.5 bg-border md:block" />
-          
+
           <div className="space-y-6">
             {dates.map((item, index) => (
               <div
@@ -80,11 +80,10 @@ const DatesPage = () => {
                   {/* Timeline dot */}
                   <div className="relative hidden md:block">
                     <div
-                      className={`flex h-12 w-12 items-center justify-center rounded-full border-2 bg-card ${
-                        item.important
+                      className={`flex h-12 w-12 items-center justify-center rounded-full border-2 bg-card ${item.important
                           ? "border-accent bg-accent/10"
                           : "border-border"
-                      }`}
+                        }`}
                     >
                       <Calendar className={`h-5 w-5 ${item.important ? "text-accent" : "text-muted-foreground"}`} />
                     </div>
@@ -92,9 +91,8 @@ const DatesPage = () => {
 
                   {/* Content card */}
                   <div
-                    className={`flex-1 rounded-lg border p-6 transition-colors hover:border-accent/30 ${
-                      item.important ? "border-accent/20 bg-accent/5" : "bg-card"
-                    }`}
+                    className={`flex-1 rounded-lg border p-6 transition-colors hover:border-accent/30 ${item.important ? "border-accent/20 bg-accent/5" : "bg-card"
+                      }`}
                   >
                     <div className="flex flex-wrap items-start justify-between gap-4">
                       <div>
@@ -112,11 +110,10 @@ const DatesPage = () => {
                         <p className="text-muted-foreground">{item.description}</p>
                       </div>
                       <span
-                        className={`rounded-md px-3 py-1 text-xs font-medium capitalize ${
-                          item.status === "upcoming"
+                        className={`rounded-md px-3 py-1 text-xs font-medium capitalize ${item.status === "upcoming"
                             ? "bg-accent/10 text-accent"
                             : "bg-success/10 text-success"
-                        }`}
+                          }`}
                       >
                         {item.status}
                       </span>
@@ -137,8 +134,8 @@ const DatesPage = () => {
             <div>
               <h3 className="mb-2 font-semibold text-foreground">Deadline Policy</h3>
               <p className="text-muted-foreground">
-                Submission deadlines are strictly enforced. The EasyChair system will close at the 
-                stated deadline time, and late submissions will not be accepted. Authors are strongly 
+                Submission deadlines are strictly enforced. The EasyChair system will close at the
+                stated deadline time, and late submissions will not be accepted. Authors are strongly
                 encouraged to submit well before the deadline to avoid last-minute technical issues.
               </p>
             </div>
@@ -159,8 +156,8 @@ const DatesPage = () => {
               </a>
             </Button>
             <Button variant="outline" asChild>
-              <Link to="/submission">
-                Submission Instructions
+              <Link to="/call-for-papers">
+                Submission Guidelines
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>

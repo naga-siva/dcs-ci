@@ -8,7 +8,6 @@ import {
   FileText,
   List,
   Calendar,
-  Send,
   MapPin,
   Users,
   Mail,
@@ -27,7 +26,7 @@ const navigation = [
   { name: "Call for Papers", href: "/call-for-papers", icon: FileText },
   { name: "Topics of Interest", href: "/topics", icon: List },
   { name: "Important Dates", href: "/dates", icon: Calendar },
-  { name: "Submission", href: "/submission", icon: Send },
+
   { name: "Venue & Travel", href: "/venue", icon: MapPin },
   { name: "Committee", href: "/committee", icon: Users },
   { name: "Contact", href: "/contact", icon: Mail },

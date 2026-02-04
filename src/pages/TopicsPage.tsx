@@ -184,12 +184,7 @@ const TopicsPage = () => {
             Review the submission guidelines and important dates before preparing your paper.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Button variant="cta" asChild>
-              <Link to="/submission">
-                Submission Instructions
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-            </Button>
+
             <Button variant="outline" asChild>
               <Link to="/call-for-papers">
                 Call for Papers
