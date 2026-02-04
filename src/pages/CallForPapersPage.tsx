@@ -98,7 +98,7 @@ const CallForPapersPage = () => {
                   Authors will need to create an EasyChair account if they do not already have one.
                 </p>
                 <Button variant="cta" asChild>
-                  <a href="https://easychair.org" target="_blank" rel="noopener noreferrer">
+                  <a href="https://easychair.org/conferences/?conf=dcsci2026" target="_blank" rel="noopener noreferrer">
                     Submit via EasyChair
                     <ExternalLink className="h-4 w-4" />
                   </a>
@@ -153,11 +153,11 @@ const CallForPapersPage = () => {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
-                  <span>Full Paper: 20 pages for main body and 30 pages in total including well-marked appendix</span>
+                  <span>Full Paper: 20 pages for main body of the paper (excluding references and well-marked appendices)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
-                  <span>Including references and appendices</span>
+                  <span>Max 30 page in total</span>
                 </li>
               </ul>
             </div>
@@ -179,10 +179,6 @@ const CallForPapersPage = () => {
             <div className="rounded-lg border bg-card p-4">
               <h4 className="mb-3 font-semibold text-foreground">Abstract</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li className="flex items-start gap-2">
-                  <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
-                  <span>Maximum 250 words</span>
-                </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
                   <span>Self-contained summary of contribution</span>

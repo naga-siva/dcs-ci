@@ -143,7 +143,7 @@ const CommitteePage = () => {
           </div>
         </section>
 
-        {/* Technical Program Committee */}
+        {/* Technical Program Committee
         <section className="mb-12">
           <div className="mb-6 flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
@@ -168,10 +168,10 @@ const CommitteePage = () => {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* Advisory Board */}
-        <section className="mb-12">
+        {/* <section className="mb-12">
           <div className="mb-6 flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
               <MessageSquare className="h-5 w-5 text-accent" />
@@ -190,7 +190,7 @@ const CommitteePage = () => {
               </div>
             ))}
           </div>
-        </section>
+        </section> */}
 
         {/* Note */}
         <div className="rounded-lg border bg-muted/50 p-6">

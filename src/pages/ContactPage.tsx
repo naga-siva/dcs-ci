@@ -57,7 +57,7 @@ const ContactPage = () => {
         </section>
 
         {/* Hosting disclaimer */}
-        <section className="mb-12">
+        {/* <section className="mb-12">
           <div className="rounded-lg border-l-4 border-l-primary bg-primary/5 p-6">
             <div className="flex items-start gap-4">
               <AlertCircle className="h-6 w-6 flex-shrink-0 text-primary" />
@@ -72,7 +72,7 @@ const ContactPage = () => {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* Copyright */}
         <section>
