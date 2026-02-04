@@ -1,7 +1,7 @@
 import { ConferenceLayout } from "@/components/layout/ConferenceLayout";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Shield, AlertTriangle, Cog, RefreshCcw, Cpu, FlaskConical, Info, Brain } from "lucide-react";
+import { ArrowRight, Shield, AlertTriangle, Cog, RefreshCcw, Cpu, FlaskConical, Info, Brain, Layers } from "lucide-react";
 
 const topics = [
   {
@@ -92,6 +92,19 @@ const topics = [
       "Automated vulnerability discovery and exploit generation",
       "AI-assisted incident response and forensic analysis",
       "Generative AI for attack simulation and red teaming",
+    ],
+  },
+  {
+    icon: Layers,
+    title: "Digital Twins and Cyber Twins",
+    description: "Virtual replicas and simulation environments for security analysis, testing, and operational resilience in critical infrastructure.",
+    subtopics: [
+      "Digital twin architectures for critical infrastructure security",
+      "Cyber twin models for attack simulation and defence validation",
+      "Real-time synchronisation and fidelity challenges in security contexts",
+      "Virtual testbeds for vulnerability assessment and penetration testing",
+      "Predictive security analytics using digital twin simulations",
+      "Integration of digital twins with SIEM and SOC operations",
     ],
   },
 ];
