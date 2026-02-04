@@ -47,7 +47,7 @@ const SubmissionPage = () => {
         {/* Submission steps */}
         <section className="mb-12">
           <h2 className="mb-8">Submission Process</h2>
-          
+
           <div className="space-y-6">
             {steps.map((step, index) => (
               <div
@@ -79,12 +79,12 @@ const SubmissionPage = () => {
         {/* Formatting requirements */}
         <section className="mb-12">
           <h2 className="mb-6">Formatting Requirements</h2>
-          
+
           <div className="conference-card mb-6">
             <h3 className="mb-4 text-lg font-semibold">Springer CCIS Format</h3>
             <p className="mb-4 text-muted-foreground">
-              All submissions must be formatted according to the Springer CCIS (Communications in Computer 
-              and Information Science) guidelines. LaTeX and Microsoft Word templates are available from the 
+              All submissions must be formatted according to the Springer CCIS (Communications in Computer
+              and Information Science) guidelines. LaTeX and Microsoft Word templates are available from the
               Springer website.
             </p>
             <Button variant="outline" asChild>
@@ -101,7 +101,7 @@ const SubmissionPage = () => {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
-                  <span>Long papers: 12–30 pages</span>
+                  <span>Full Paper: 20 pages for main body and 30 pages in total including well-marked appendix</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
@@ -157,7 +157,7 @@ const SubmissionPage = () => {
         {/* Anonymization */}
         <section className="mb-12">
           <h2 className="mb-6">Double-Blind Review</h2>
-          
+
           <div className="rounded-lg border bg-destructive/5 border-destructive/20 p-6">
             <div className="flex items-start gap-4">
               <AlertCircle className="h-6 w-6 flex-shrink-0 text-destructive" />
@@ -180,9 +180,9 @@ const SubmissionPage = () => {
         {/* Review process */}
         <section className="mb-12">
           <h2 className="mb-6">Review Process</h2>
-          
+
           <p>
-            All submissions undergo rigorous peer review by the international Technical Program Committee (TPC). 
+            All submissions undergo rigorous peer review by the international Technical Program Committee (TPC).
             Each paper is reviewed by at least three experts in the relevant domain. The review criteria include:
           </p>
 
@@ -203,8 +203,8 @@ const SubmissionPage = () => {
           </div>
 
           <p className="mt-6 text-muted-foreground">
-            The program chairs make final acceptance decisions based on reviewer recommendations, taking into 
-            account the overall program balance and quality threshold. Authors will receive detailed feedback 
+            The program chairs make final acceptance decisions based on reviewer recommendations, taking into
+            account the overall program balance and quality threshold. Authors will receive detailed feedback
             from reviewers to support revision of accepted papers.
           </p>
         </section>
@@ -218,7 +218,7 @@ const SubmissionPage = () => {
             <div>
               <h3 className="mb-2 font-semibold text-foreground">Questions About Submission?</h3>
               <p className="text-muted-foreground">
-                If you have questions about the submission process, paper formatting, or topic suitability, 
+                If you have questions about the submission process, paper formatting, or topic suitability,
                 please contact the program chairs via the contact page. We are happy to assist prospective authors.
               </p>
             </div>

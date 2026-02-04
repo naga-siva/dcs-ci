@@ -24,7 +24,7 @@ const CallForPapersPage = () => {
       <div className="section-container prose-academic">
         <section className="mb-12">
           <h2 className="mb-6">Invitation to Contribute</h2>
-          
+
           <p>
             The Design of Cyber-Secure Critical Infrastructure (DCS-CI) 26 conference invites researchers, practitioners, and thought leaders to submit original work that advances our collective understanding of how to design, deploy, and maintain secure critical infrastructure systems.
           </p>
@@ -40,7 +40,7 @@ const CallForPapersPage = () => {
 
         <section className="mb-12">
           <h2 className="mb-6">Submission Platform</h2>
-          
+
           <div className="conference-card">
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-accent/10">
@@ -49,7 +49,7 @@ const CallForPapersPage = () => {
               <div className="flex-1">
                 <h3 className="mb-2 text-lg font-semibold">EasyChair Submission System</h3>
                 <p className="mb-4 text-muted-foreground">
-                  All submissions must be made through the EasyChair conference management system. 
+                  All submissions must be made through the EasyChair conference management system.
                   Authors will need to create an EasyChair account if they do not already have one.
                 </p>
                 <Button variant="cta" asChild>
@@ -65,20 +65,20 @@ const CallForPapersPage = () => {
 
         <section className="mb-12">
           <h2 className="mb-6">Paper Types and Requirements</h2>
-          
+
           <div className="conference-card mb-6">
             <div className="flex items-start gap-4">
               <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10">
                 <BookOpen className="h-6 w-6 text-primary" />
               </div>
               <div>
-                <h3 className="mb-2 text-lg font-semibold">Long Papers</h3>
+                <h3 className="mb-2 text-lg font-semibold">Full Papers</h3>
                 <p className="mb-2 text-muted-foreground">
                   12–30 pages in Springer CCIS format
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  Full research papers presenting substantial original contributions, including theoretical frameworks, 
-                  empirical studies, system designs, or comprehensive case studies. Papers should include thorough 
+                  Full research papers presenting substantial original contributions, including theoretical frameworks,
+                  empirical studies, system designs, or comprehensive case studies. Papers should include thorough
                   literature review, clear methodology, and rigorous evaluation.
                 </p>
               </div>
@@ -110,14 +110,14 @@ const CallForPapersPage = () => {
 
         <section className="mb-12">
           <h2 className="mb-6">Publication Venue</h2>
-          
+
           <div className="topic-card">
             <h3 className="mb-3 text-lg font-semibold">
               Communications in Computer and Information Science (CCIS)
             </h3>
             <p className="mb-4 text-muted-foreground">
-              Accepted papers will be published in the Springer Nature CCIS series, a well-established 
-              publication venue for computer science research. CCIS volumes are indexed in major databases 
+              Accepted papers will be published in the Springer Nature CCIS series, a well-established
+              publication venue for computer science research. CCIS volumes are indexed in major databases
               including DBLP, Google Scholar, and Scopus.
             </p>
             <p className="text-sm text-muted-foreground">
@@ -128,7 +128,7 @@ const CallForPapersPage = () => {
 
         <section className="mb-12">
           <h2 className="mb-6">Encouraging Interdisciplinary and Practice-Informed Submissions</h2>
-          
+
           <p>
             DCS-CI 26 particularly welcomes submissions that:
           </p>
@@ -152,9 +152,9 @@ const CallForPapersPage = () => {
           </ul>
 
           <p>
-            The program committee recognizes that some of the most impactful contributions emerge from 
-            practitioners reflecting on operational experience. We encourage submissions from industry 
-            professionals, even if the work does not conform to traditional academic paper structures, 
+            The program committee recognizes that some of the most impactful contributions emerge from
+            practitioners reflecting on operational experience. We encourage submissions from industry
+            professionals, even if the work does not conform to traditional academic paper structures,
             provided it offers rigorous and generalizable insights.
           </p>
         </section>
