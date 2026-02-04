@@ -113,7 +113,7 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
         {/* Hosting disclaimer */}
         <div className="border-t border-sidebar-border px-4 py-3">
           <p className="text-xs text-sidebar-foreground/50 leading-relaxed">
-            ITRUST @ 2026
+            Design of Cyber Secure Critical Infrastructure Conference @ 2026
           </p>
         </div>
       </aside>
