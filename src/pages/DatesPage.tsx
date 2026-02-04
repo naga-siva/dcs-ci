@@ -81,8 +81,8 @@ const DatesPage = () => {
                   <div className="relative hidden md:block">
                     <div
                       className={`flex h-12 w-12 items-center justify-center rounded-full border-2 bg-card ${item.important
-                          ? "border-accent bg-accent/10"
-                          : "border-border"
+                        ? "border-accent bg-accent/10"
+                        : "border-border"
                         }`}
                     >
                       <Calendar className={`h-5 w-5 ${item.important ? "text-accent" : "text-muted-foreground"}`} />
@@ -111,8 +111,8 @@ const DatesPage = () => {
                       </div>
                       <span
                         className={`rounded-md px-3 py-1 text-xs font-medium capitalize ${item.status === "upcoming"
-                            ? "bg-accent/10 text-accent"
-                            : "bg-success/10 text-success"
+                          ? "bg-accent/10 text-accent"
+                          : "bg-success/10 text-success"
                           }`}
                       >
                         {item.status}
@@ -150,7 +150,7 @@ const DatesPage = () => {
           </p>
           <div className="flex flex-wrap gap-4">
             <Button variant="cta" asChild>
-              <a href="https://easychair.org" target="_blank" rel="noopener noreferrer">
+              <a href="https://easychair.org/conferences/?conf=dcsci2026" target="_blank" rel="noopener noreferrer">
                 Submit via EasyChair
                 <ExternalLink className="h-4 w-4" />
               </a>
