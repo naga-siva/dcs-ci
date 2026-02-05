@@ -119,7 +119,7 @@ const CallForPapersPage = () => {
               <div>
                 <h3 className="mb-2 text-lg font-semibold">Full Paper</h3>
                 <p className="mb-2 text-muted-foreground">
-                  20–30 pages in Springer CCIS format
+                  {/* 20–30 pages in Springer CCIS format */}
                 </p>
                 <p className="text-sm text-muted-foreground">
                   Full research papers presenting substantial original contributions, including theoretical frameworks,
@@ -153,11 +153,11 @@ const CallForPapersPage = () => {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
-                  <span>Full Paper: 20 pages for main body of the paper (excluding references and well-marked appendices)</span>
+                  <span>Full Paper: 20 pages for main body of the paper </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-success" />
-                  <span>Max 30 page in total</span>
+                  <span>Max 30 page in total, including appendices</span>
                 </li>
               </ul>
             </div>

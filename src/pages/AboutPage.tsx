@@ -23,13 +23,13 @@ const AboutPage = () => {
             <Target className="h-6 w-6 text-accent" />
             Why This Conference Exists
           </h2>
-          
+
           <p>
             Critical infrastructures underpin the functioning of modern societies. They enable the continuous provision of essential services, support economic activity, safeguard public safety, and contribute to national and societal resilience. Water treatment plants, electrical grids, transportation systems, and healthcare networks are increasingly reliant on interconnected digital systems—systems that must be protected not merely as an afterthought, but as a fundamental design principle.
           </p>
 
           <p>
-            The Design of Cyber-Secure Critical Infrastructure (DCS-CI) conference series responds to this urgent need. It convenes researchers, engineers, policymakers, and practitioners who share a commitment to embedding security into the very architecture of the systems upon which societies depend.
+            As the flagship venue, DCS-CI aims at convening leading researchers, engineers, policymakers, and practitioners who share a commitment to embedding security into the very architecture of the systems upon which societies depend.
           </p>
 
           <p>
@@ -42,7 +42,7 @@ const AboutPage = () => {
             <History className="h-6 w-6 text-accent" />
             Building on DCS-Water 24 and DCS-Water 25
           </h2>
-          
+
           <p>
             The DCS-CI series has its origins in the DCS-Water conferences, which focused specifically on the cybersecurity challenges facing water and wastewater utilities. DCS-Water 24 and DCS-Water 25, held under the auspices of the iTrust research centre at the Singapore University of Technology and Design, brought together world-leading experts to address operational technology (OT) vulnerabilities, cyber-physical attack scenarios, and resilience strategies for water critical infrastructure.
           </p>
@@ -61,7 +61,7 @@ const AboutPage = () => {
             <Globe className="h-6 w-6 text-accent" />
             Why System-Level, Secure-by-Design Thinking is Critical
           </h2>
-          
+
           <p>
             Modern critical infrastructure systems are complex socio-technical assemblages. They comprise legacy industrial control systems, contemporary IT networks, cloud-based analytics platforms, and human operators—all interacting in intricate and often unpredictable ways. Securing such systems requires a holistic, system-level perspective.
           </p>
@@ -97,7 +97,7 @@ const AboutPage = () => {
         <div className="mt-12 rounded-lg border-l-4 border-l-accent bg-accent/5 p-6">
           <h3 className="mb-2">Join Us in Advancing Critical Infrastructure Security</h3>
           <p className="mb-4 text-muted-foreground">
-            We invite researchers, practitioners, and policymakers to contribute to this important conversation. 
+            We invite researchers, practitioners, and policymakers to contribute to this important conversation.
             Review our topics of interest and consider submitting your work.
           </p>
           <div className="flex flex-wrap gap-4">

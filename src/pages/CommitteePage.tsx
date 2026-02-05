@@ -33,6 +33,31 @@ const CommitteePage = () => {
                 affiliation: "SUTD, Singapore",
                 image: "/Jianying Zhou (SUTD, Singapore).jpg"
               },
+            ].map((chair) => (
+              <div key={chair.name} className="conference-card flex flex-col items-center text-center">
+                <img
+                  src={chair.image}
+                  alt={chair.name}
+                  className="mb-4 h-24 w-24 rounded-full object-cover object-top border-2 border-muted"
+                />
+                <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
+                <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Industrial Track Chair */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <Award className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">Industrial Track Chair</h2>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
               {
                 name: "Melissa Meeker",
                 affiliation: "TWT, USA",
@@ -43,7 +68,7 @@ const CommitteePage = () => {
                 <img
                   src={chair.image}
                   alt={chair.name}
-                  className="mb-4 h-24 w-24 rounded-full object-cover border-2 border-muted"
+                  className="mb-4 h-24 w-24 rounded-full object-cover object-top border-2 border-muted"
                 />
                 <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
                 <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
@@ -78,7 +103,7 @@ const CommitteePage = () => {
                 <img
                   src={chair.image}
                   alt={chair.name}
-                  className="mb-4 h-24 w-24 rounded-full object-cover border-2 border-muted"
+                  className="mb-4 h-24 w-24 rounded-full object-cover object-top border-2 border-muted"
                 />
                 <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
                 <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
@@ -117,10 +142,22 @@ const CommitteePage = () => {
                 image: "/Awais Yousaf (SUTD, Singapore).jpg"
               },
               {
+                role: "Poster Chair",
+                name: "Gauthama Raman",
+                affiliation: "SUTD, Singapore",
+                image: "/Gauthama Raman (SUTD, Singapore).jpg"
+              },
+              {
                 role: "Publicity Chair",
                 name: "Vanessa Lee",
                 affiliation: "SUTD, Singapore",
                 image: "/Vanessa Lee (SUTD, Singapore).jpg"
+              },
+              {
+                role: "Publicity Chair",
+                name: "Kristan VandenHeuvel",
+                affiliation: "TWT, USA",
+                image: "/Kristan VandenHeuvel (TWT, USA).jpg"
               },
               {
                 role: "Web Chair",
@@ -133,7 +170,7 @@ const CommitteePage = () => {
                 <img
                   src={chair.image}
                   alt={chair.name}
-                  className="mb-4 h-24 w-24 rounded-full object-cover border-2 border-muted"
+                  className="mb-4 h-24 w-24 rounded-full object-cover object-top border-2 border-muted"
                 />
                 <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
                 <p className="text-sm font-medium text-primary">{chair.role}</p>

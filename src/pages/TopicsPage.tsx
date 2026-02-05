@@ -96,16 +96,17 @@ const topics = [
   },
   {
     icon: Layers,
-    title: "Digital Twins and Cyber Twins",
+    title: "Digital Twins and Cyber Twins *",
     description: "Virtual replicas and simulation environments for security analysis, testing, and operational resilience in critical infrastructure.",
     subtopics: [
       "Digital twin architectures for critical infrastructure security",
       "Cyber twin models for attack simulation and defence validation",
       "Real-time synchronisation and fidelity challenges in security contexts",
-      "Virtual testbeds for vulnerability assessment and penetration testing",
+      "AI-assisted design and implementation of digital twins and cyber ranges",
       "Predictive security analytics using digital twin simulations",
       "Integration of digital twins with SIEM and SOC operations",
     ],
+    note: "*we define Cyber Twins as “purpose-built digital twins for cyber use cases”",
   },
 ];
 
@@ -143,7 +144,7 @@ const TopicsPage = () => {
 
               <div className="ml-16">
                 <h4 className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-                  Example Areas
+                  Example sub-topics
                 </h4>
                 <ul className="grid gap-2 sm:grid-cols-2">
                   {topic.subtopics.map((subtopic) => (
@@ -153,6 +154,11 @@ const TopicsPage = () => {
                     </li>
                   ))}
                 </ul>
+                {(topic as any).note && (
+                  <p className="mt-4 text-sm italic text-muted-foreground">
+                    {(topic as any).note}
+                  </p>
+                )}
               </div>
             </div>
           ))}

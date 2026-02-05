@@ -23,12 +23,12 @@ const dates = [
     description: "Authors will be notified of the paper acceptance decision.",
     status: "upcoming",
   },
-  {
-    date: "15 July 2026",
-    event: "Camera-Ready Deadline",
-    description: "Final camera-ready versions due for accepted papers.",
-    status: "upcoming",
-  },
+  // {
+  //   date: "15 July 2026",
+  //   event: "Camera-Ready Deadline",
+  //   description: "Final camera-ready versions due for accepted papers.",
+  //   status: "upcoming",
+  // },
   {
     date: "2–3 September 2026",
     event: "Conference Dates",

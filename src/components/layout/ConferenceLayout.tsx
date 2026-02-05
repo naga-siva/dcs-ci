@@ -125,8 +125,10 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
         <footer className="border-t bg-card">
           <div className="mx-auto max-w-7xl px-4 py-8 md:px-6 lg:px-8">
             <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-6">
                 <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-14 w-auto object-contain" />
+                <img src="/TWT_logo.jpg" alt="TWT Logo" className="h-14 w-auto object-contain" />
+                <img src="/itrust_logo.png" alt="iTrust Logo" className="h-14 w-auto object-contain" />
               </div>
               <div className="text-center md:text-right">
                 <p className="text-xs text-muted-foreground">
