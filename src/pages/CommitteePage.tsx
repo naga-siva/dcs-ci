@@ -23,7 +23,7 @@ const CommitteePage = () => {
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
               <Award className="h-5 w-5 text-accent" />
             </div>
-            <h2 className="text-2xl font-semibold text-foreground">General Chairs</h2>
+            <h2 className="text-2xl font-semibold text-foreground">General Chair</h2>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -32,6 +32,42 @@ const CommitteePage = () => {
                 name: "Jianying Zhou",
                 affiliation: "SUTD, Singapore",
                 image: "/Jianying Zhou (SUTD, Singapore).jpg"
+              },
+            ].map((chair) => (
+              <div key={chair.name} className="conference-card flex flex-col items-center text-center">
+                <img
+                  src={chair.image}
+                  alt={chair.name}
+                  className="mb-4 h-24 w-24 rounded-full object-cover object-top border-2 border-muted"
+                />
+                <h3 className="mb-1 font-semibold text-foreground">{chair.name}</h3>
+                <p className="text-sm text-muted-foreground">{chair.affiliation}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+
+        {/* Program Chairs */}
+        <section className="mb-12">
+          <div className="mb-6 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
+              <BookOpen className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="text-2xl font-semibold text-foreground">Program Chairs</h2>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                name: "Saman Zonouz",
+                affiliation: "GaTech, USA",
+                image: "/Saman Zonouz (GaTech, USA).webp"
+              },
+              {
+                name: "Daisuke Mashima",
+                affiliation: "SUTD, Singapore",
+                image: "/Daisuke Mashima (SUTD, Singapore) .jpg"
               },
             ].map((chair) => (
               <div key={chair.name} className="conference-card flex flex-col items-center text-center">
@@ -77,26 +113,21 @@ const CommitteePage = () => {
           </div>
         </section>
 
-        {/* Program Chairs */}
+        {/* Training & Demo Chair */}
         <section className="mb-12">
           <div className="mb-6 flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
-              <BookOpen className="h-5 w-5 text-accent" />
+              <Award className="h-5 w-5 text-accent" />
             </div>
-            <h2 className="text-2xl font-semibold text-foreground">Program Chairs</h2>
+            <h2 className="text-2xl font-semibold text-foreground">Training & Demo Chair</h2>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
               {
-                name: "Saman Zonouz",
-                affiliation: "GaTech, USA",
-                image: "/Saman Zonouz (GaTech, USA).webp"
-              },
-              {
-                name: "Daisuke Mashima",
+                name: "Aditya Mathur",
                 affiliation: "SUTD, Singapore",
-                image: "/Daisuke Mashima (SUTD, Singapore) .jpg"
+                image: "/Aditya Mathur (SUTD, Singapore).jpg"
               },
             ].map((chair) => (
               <div key={chair.name} className="conference-card flex flex-col items-center text-center">
@@ -123,12 +154,6 @@ const CommitteePage = () => {
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              {
-                role: "Training & Demo Chair",
-                name: "Aditya Mathur",
-                affiliation: "SUTD, Singapore",
-                image: "/Aditya Mathur (SUTD, Singapore).jpg"
-              },
               {
                 role: "Organizing Chair",
                 name: "Mark Goh",

@@ -11,22 +11,22 @@ export function OverviewSection() {
             <BookOpen className="h-4 w-4" />
             Conference Overview
           </span>
-          
+
           <h2 className="mb-6 text-foreground">
             Advancing Secure-by-Design Principles for Critical Infrastructure
           </h2>
-          
+
           <div className="prose-academic text-left">
             <p className="text-lg text-muted-foreground">
-              Critical infrastructures underpin the functioning of modern societies. They enable the 
-              continuous provision of essential services, support economic activity, safeguard public 
+              Critical infrastructures underpin the functioning of modern societies. They enable the
+              continuous provision of essential services, support economic activity, safeguard public
               safety, and contribute to national and societal resilience.
             </p>
-            
+
             <p className="text-muted-foreground">
-              DCS-CI 26 brings together researchers, practitioners, regulators, and industry leaders 
-              to explore system-level, secure-by-design approaches that address the unique challenges 
-              of protecting water systems, energy grids, transportation networks, and other critical 
+              DCS-CI is a Joint Academic-Industrial Forum bringing together researchers, practitioners, regulators, and industry leaders
+              to explore system-level, secure-by-design approaches that address the unique challenges
+              of protecting water systems, energy grids, transportation networks, and other critical
               infrastructure sectors.
             </p>
           </div>

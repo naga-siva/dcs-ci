@@ -66,9 +66,11 @@ export function ImportantDatesSection() {
             <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/5 via-accent/10 to-primary/5 p-8">
               <div className="h-full rounded-xl border border-accent/20 bg-card/50 backdrop-blur grid-pattern flex items-center justify-center">
                 <div className="text-center">
-                  <div className="mb-4 text-6xl font-bold text-primary">2026</div>
-                  <div className="text-lg font-medium text-accent">September 2–3</div>
-                  <div className="mt-2 text-sm text-muted-foreground">Buford, Georgia</div>
+                  <img
+                    src="/dcs-logo.png"
+                    alt="DCS Logo"
+                    className="mx-auto h-auto max-w-[240px] drop-shadow-md transition-transform duration-300 hover:scale-105"
+                  />
                 </div>
               </div>
             </div>

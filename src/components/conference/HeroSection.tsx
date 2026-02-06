@@ -13,7 +13,7 @@ export function HeroSection() {
             <div className="mb-6 animate-fade-in flex justify-center lg:justify-start">
               <span className="inline-flex items-center gap-2 rounded-full border border-infrastructure-foreground/20 bg-infrastructure-foreground/10 px-4 py-1.5 text-sm font-medium text-infrastructure-foreground">
                 <Calendar className="h-4 w-4" />
-                International Conference 2026
+                DCS-CI 2026
               </span>
             </div>
 
@@ -26,7 +26,7 @@ export function HeroSection() {
 
             {/* Subtitle */}
             <p className="mb-8 text-lg text-infrastructure-foreground/80 md:text-xl animate-fade-in mx-auto lg:mx-0" style={{ animationDelay: "0.2s" }}>
-              An International Conference on Secure-by-Design Approaches for Critical Infrastructure
+              An International Conference on Secure-by-Design for Critical Infrastructure
             </p>
 
             {/* Event details */}
