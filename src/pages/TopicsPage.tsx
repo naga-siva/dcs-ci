@@ -106,7 +106,7 @@ const topics = [
       "Predictive security analytics using digital twin simulations",
       "Integration of digital twins with SIEM and SOC operations",
     ],
-    note: "*we define Cyber Twins as “purpose-built digital twins for cyber use cases”",
+    note: "*We define Cyber Twins as “purpose-built digital twins for cyber use cases”",
   },
 ];
 
