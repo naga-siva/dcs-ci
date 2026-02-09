@@ -23,7 +23,7 @@ export function OverviewSection() {
               safety, and contribute to national and societal resilience.
             </p>
 
-            <p className="text-muted-foreground">
+            <p className="text-lg text-muted-foreground">
               DCS-CI is a <span className="font-bold">Joint Academic-Industrial Forum</span> bringing together researchers, practitioners, regulators, and industry leaders
               to explore system-level, secure-by-design approaches that address the unique challenges
               of protecting water systems, energy grids, transportation networks, and other critical

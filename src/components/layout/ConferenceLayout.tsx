@@ -28,7 +28,7 @@ const navigation = [
   { name: "Important Dates", href: "/dates", icon: Calendar },
 
   { name: "Venue & Travel", href: "/venue", icon: MapPin },
-  { name: "Committee", href: "/committee", icon: Users },
+  { name: "Organization", href: "/organization", icon: Users },
   { name: "Contact", href: "/contact", icon: Mail },
 ];
 
@@ -69,9 +69,13 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
         )}
       >
         {/* Sidebar header */}
-        <div className="flex h-20 items-center border-b border-sidebar-border px-6">
-          <Link to="/" className="flex w-full items-center justify-center p-2" onClick={() => setSidebarOpen(false)}>
-            <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-14 w-auto object-contain" />
+        <div className="flex w-full items-center justify-center border-b border-sidebar-border px-6 py-6">
+          <Link
+            to="/"
+            className="flex h-20 w-full items-center justify-center rounded-md bg-white p-2 shadow-sm transition-opacity hover:opacity-80"
+            onClick={() => setSidebarOpen(false)}
+          >
+            <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-full w-auto object-contain" />
           </Link>
         </div>
 
@@ -112,11 +116,23 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
         {/* Sidebar logos */}
         <div className="border-t border-sidebar-border px-6 py-6">
           <div className="flex flex-col items-center gap-4">
-            <a href="https://www.theh2otower.org/" target="_blank" rel="noopener noreferrer" title="TWT Website">
-              <img src="/TWT_logo.jpg" alt="TWT Logo" className="h-12 w-auto object-contain transition-opacity hover:opacity-80" />
+            <a
+              href="https://www.theh2otower.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="TWT Website"
+              className="flex h-20 w-full items-center justify-center rounded-md bg-white p-2 shadow-sm transition-opacity hover:opacity-80"
+            >
+              <img src="/TWT_logo.jpg" alt="TWT Logo" className="h-full w-auto object-contain" />
             </a>
-            <a href="https://itrust.sutd.edu.sg/" target="_blank" rel="noopener noreferrer" title="iTrust Website">
-              <img src="/itrust_logo.png" alt="iTrust Logo" className="h-12 w-auto object-contain transition-opacity hover:opacity-80" />
+            <a
+              href="https://itrust.sutd.edu.sg/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="iTrust Website"
+              className="flex h-20 w-full items-center justify-center rounded-md bg-white p-2 shadow-sm transition-opacity hover:opacity-80"
+            >
+              <img src="/itrust_logo.png" alt="iTrust Logo" className="h-full w-auto object-contain" />
             </a>
           </div>
         </div>

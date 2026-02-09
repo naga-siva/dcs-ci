@@ -10,7 +10,7 @@ import TopicsPage from "./pages/TopicsPage";
 import DatesPage from "./pages/DatesPage";
 
 import VenuePage from "./pages/VenuePage";
-import CommitteePage from "./pages/CommitteePage";
+import OrganizationPage from "./pages/OrganizationPage";
 import ContactPage from "./pages/ContactPage";
 import NotFound from "./pages/NotFound";
 
@@ -30,7 +30,7 @@ const App = () => (
           <Route path="/dates" element={<DatesPage />} />
 
           <Route path="/venue" element={<VenuePage />} />
-          <Route path="/committee" element={<CommitteePage />} />
+          <Route path="/organization" element={<OrganizationPage />} />
           <Route path="/contact" element={<ContactPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

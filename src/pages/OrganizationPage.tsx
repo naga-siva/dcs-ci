@@ -1,13 +1,13 @@
 import { ConferenceLayout } from "@/components/layout/ConferenceLayout";
 import { Users, Award, BookOpen, MessageSquare } from "lucide-react";
 
-const CommitteePage = () => {
+const OrganizationPage = () => {
   return (
     <ConferenceLayout>
       {/* Page header */}
       <div className="border-b bg-card">
         <div className="section-container">
-          <h1 className="text-foreground">Committee</h1>
+          <h1 className="text-foreground">Organization</h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
             The conference is organised by an international team of researchers and practitioners
             with expertise in critical infrastructure security.
@@ -61,7 +61,7 @@ const CommitteePage = () => {
             {[
               {
                 name: "Saman Zonouz",
-                affiliation: "GaTech, USA",
+                affiliation: "Georgia Tech, USA",
                 image: "/Saman Zonouz (GaTech, USA).webp"
               },
               {
@@ -96,7 +96,7 @@ const CommitteePage = () => {
             {[
               {
                 name: "Melissa Meeker",
-                affiliation: "TWT, USA",
+                affiliation: "The Water Tower, USA",
                 image: "/Melissa Meeker (TWT, USA).jpeg"
               },
             ].map((chair) => (
@@ -181,7 +181,7 @@ const CommitteePage = () => {
               {
                 role: "Publicity Chair",
                 name: "Kristan VandenHeuvel",
-                affiliation: "TWT, USA",
+                affiliation: "The Water Tower, USA",
                 image: "/Kristan VandenHeuvel (TWT, USA).jpg"
               },
               {
@@ -266,4 +266,4 @@ const CommitteePage = () => {
   );
 };
 
-export default CommitteePage;
+export default OrganizationPage;
