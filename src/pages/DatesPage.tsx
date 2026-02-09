@@ -13,7 +13,7 @@ const dates = [
   {
     date: "13 April 2026",
     event: "Submission Deadline",
-    description: "Final deadline for all paper submissions. No extensions will be granted.",
+    description: "Final deadline for all paper submissions.",
     status: "upcoming",
     important: true,
   },

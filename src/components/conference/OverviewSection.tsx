@@ -24,7 +24,7 @@ export function OverviewSection() {
             </p>
 
             <p className="text-muted-foreground">
-              DCS-CI is a Joint Academic-Industrial Forum bringing together researchers, practitioners, regulators, and industry leaders
+              DCS-CI is a <span className="font-bold">Joint Academic-Industrial Forum</span> bringing together researchers, practitioners, regulators, and industry leaders
               to explore system-level, secure-by-design approaches that address the unique challenges
               of protecting water systems, energy grids, transportation networks, and other critical
               infrastructure sectors.

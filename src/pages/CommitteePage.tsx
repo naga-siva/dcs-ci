@@ -7,7 +7,7 @@ const CommitteePage = () => {
       {/* Page header */}
       <div className="border-b bg-card">
         <div className="section-container">
-          <h1 className="text-foreground">Organising Committee</h1>
+          <h1 className="text-foreground">Committee</h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
             The conference is organised by an international team of researchers and practitioners
             with expertise in critical infrastructure security.
@@ -143,13 +143,13 @@ const CommitteePage = () => {
           </div>
         </section>
 
-        {/* Organizing Chairs */}
+        {/* Organizing Committee */}
         <section className="mb-12">
           <div className="mb-6 flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10">
               <Users className="h-5 w-5 text-accent" />
             </div>
-            <h2 className="text-2xl font-semibold text-foreground">Organizing Chairs</h2>
+            <h2 className="text-2xl font-semibold text-foreground">Organizing Committee</h2>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

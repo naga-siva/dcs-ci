@@ -109,11 +109,16 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
           </a>
         </div>
 
-        {/* Hosting disclaimer */}
-        <div className="border-t border-sidebar-border px-4 py-3">
-          <p className="text-xs text-sidebar-foreground/50 leading-relaxed">
-            Design of Cyber Secure Critical Infrastructure Conference @ 2026
-          </p>
+        {/* Sidebar logos */}
+        <div className="border-t border-sidebar-border px-6 py-6">
+          <div className="flex flex-col items-center gap-4">
+            <a href="https://www.theh2otower.org/" target="_blank" rel="noopener noreferrer" title="TWT Website">
+              <img src="/TWT_logo.jpg" alt="TWT Logo" className="h-12 w-auto object-contain transition-opacity hover:opacity-80" />
+            </a>
+            <a href="https://itrust.sutd.edu.sg/" target="_blank" rel="noopener noreferrer" title="iTrust Website">
+              <img src="/itrust_logo.png" alt="iTrust Logo" className="h-12 w-auto object-contain transition-opacity hover:opacity-80" />
+            </a>
+          </div>
         </div>
       </aside>
 
@@ -127,8 +132,6 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
             <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
               <div className="flex items-center gap-6">
                 <img src="/dcs-logo.png" alt="DCS-CI Logo" className="h-14 w-auto object-contain" />
-                <img src="/TWT_logo.jpg" alt="TWT Logo" className="h-14 w-auto object-contain" />
-                <img src="/itrust_logo.png" alt="iTrust Logo" className="h-14 w-auto object-contain" />
               </div>
               <div className="text-center md:text-right">
                 <p className="text-xs text-muted-foreground">
