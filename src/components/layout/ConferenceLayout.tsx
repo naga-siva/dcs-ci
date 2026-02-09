@@ -103,7 +103,7 @@ export function ConferenceLayout({ children }: ConferenceLayoutProps) {
         {/* Sidebar footer with CTA */}
         <div className="border-t border-sidebar-border p-4">
           <a
-            href="https://easychair.org"
+            href="https://easychair.org/my2/conference?conf=dcsci2026"
             target="_blank"
             rel="noopener noreferrer"
             className="flex w-full items-center justify-center gap-2 rounded-md bg-sidebar-primary px-4 py-2.5 text-sm font-medium text-sidebar-primary-foreground transition-colors hover:bg-sidebar-primary/90"
