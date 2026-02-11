@@ -18,6 +18,11 @@ const dates = [
     event: "Acceptance Notification",
     status: "upcoming",
   },
+  {
+    date: "1 July 2026",
+    event: "Camera-Ready Deadline",
+    status: "upcoming",
+  },
 ];
 
 export function ImportantDatesSection() {

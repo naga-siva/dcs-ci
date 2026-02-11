@@ -63,6 +63,10 @@ const CallForPapersPage = () => {
           <p>
             The conference seeks work that is rigorous, relevant, and actionable—research that not only advances academic knowledge but also informs the practices of infrastructure operators, system integrators, and regulatory bodies.
           </p>
+
+          <p>
+            There will also be a Best Paper Award to recognize outstanding research contributions.
+          </p>
         </section>
 
         <section className="mb-12">

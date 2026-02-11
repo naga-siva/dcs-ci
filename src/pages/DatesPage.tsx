@@ -23,12 +23,12 @@ const dates = [
     description: "Authors will be notified of the paper acceptance decision.",
     status: "upcoming",
   },
-  // {
-  //   date: "15 July 2026",
-  //   event: "Camera-Ready Deadline",
-  //   description: "Final camera-ready versions due for accepted papers.",
-  //   status: "upcoming",
-  // },
+  {
+    date: "1 July 2026",
+    event: "Camera-Ready Deadline",
+    description: "Final camera-ready versions due for accepted papers.",
+    status: "upcoming",
+  },
   {
     date: "2–3 September 2026",
     event: "Conference Dates",
@@ -57,7 +57,7 @@ const DatesPage = () => {
           <div className="flex items-center gap-3">
             <Clock className="h-5 w-5 text-accent" />
             <p className="text-sm font-medium text-foreground">
-              All deadlines are at <strong>23:59 GMT+8</strong> (Singapore Time) on the stated date.
+              All deadlines are at <strong>23:59 GMT+8</strong> AOE (anywhyere on earth) on the stated date.
             </p>
           </div>
         </div>
