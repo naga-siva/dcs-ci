@@ -46,7 +46,7 @@ const DatesPage = () => {
         <div className="section-container">
           <h1 className="text-foreground">Important Dates</h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            Key dates and deadlines for DCS-CI 26. All submission deadlines are at 23:59 GMT+8.
+            Key dates and deadlines for DCS-CI 26. All submission deadlines are at 23:59 AOE.
           </p>
         </div>
       </div>
@@ -57,7 +57,7 @@ const DatesPage = () => {
           <div className="flex items-center gap-3">
             <Clock className="h-5 w-5 text-accent" />
             <p className="text-sm font-medium text-foreground">
-              All deadlines are at <strong>23:59 GMT+8</strong> AOE (anywhyere on earth) on the stated date.
+              All deadlines are at <strong>23:59 </strong> AOE (anywhyere on earth) on the stated date.
             </p>
           </div>
         </div>
