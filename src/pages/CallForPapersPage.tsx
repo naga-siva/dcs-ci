@@ -65,7 +65,7 @@ const CallForPapersPage = () => {
           </p>
 
           <p>
-            There will also be a Best Paper Award to recognize outstanding research contributions.
+            <strong>There will also be a Best Paper Award to recognize outstanding research contributions.</strong>
           </p>
         </section>
 
