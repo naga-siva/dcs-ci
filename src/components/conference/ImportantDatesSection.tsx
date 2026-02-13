@@ -34,7 +34,7 @@ export function ImportantDatesSection() {
           <div>
             <h2 className="mb-4 text-foreground">Important Dates</h2>
             <p className="mb-8 text-muted-foreground">
-              Mark your calendar for these key milestones. All deadlines are at 23:59 GMT+8.
+              Mark your calendar for these key milestones. All deadlines are at 23:59 AOE.
             </p>
 
             <div className="space-y-4">
