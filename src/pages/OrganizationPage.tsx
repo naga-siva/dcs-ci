@@ -216,6 +216,7 @@ const OrganizationPage = () => {
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
+              { name: "Alex Stefanov", affiliation: "TU Delft, Netherlands" },
               { name: "Awais Rashid", affiliation: "University of Bristol, UK" },
               { name: "Binbin Chen", affiliation: "SUTD, Singapore" },
               { name: "Biplab Sikdar", affiliation: "NUS, Singapore" },
