@@ -225,6 +225,7 @@ const OrganizationPage = () => {
               { name: "Daniel Xiapu Luo", affiliation: "The Hong Kong Polytechnic University, HK" },
               { name: "Daniele Antonioli", affiliation: "EURECOM, France" },
               { name: "David Yau", affiliation: "SUTD, Singapore" },
+              { name: "Dongyan Xu", affiliation: "Purdue University, USA" },
               { name: "Dieter Gollmann", affiliation: "TU Hamburg, Germany" },
               { name: "Eunsuk Kang", affiliation: "Carnegie Mellon University, USA" },
               { name: "Hongxin Hu", affiliation: "University at Buffalo, USA" },
